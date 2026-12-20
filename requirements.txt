@@ -1,0 +1,11 @@
+ultralytics>=8.3.0
+onnxruntime>=1.19.0
+opencv-python>=4.10.0
+streamlit>=1.40.0
+pandas>=2.2.0
+numpy>=1.26.0
+plotly>=5.24.0
+pillow>=10.4.0
+lap>=0.5.12
+scipy>=1.13.0
+pytest>=8.0.0
